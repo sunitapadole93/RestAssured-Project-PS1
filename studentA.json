@@ -1,0 +1,24 @@
+{
+"students":[
+{
+    "id": "1",
+	 "name": "John",
+	 "location":"india",
+	 "phone":"123456789",
+	 "coutses":["java","selenium"]
+},
+{
+    "id": "2",
+	 "name": "Kim",
+	 "location":"UK",
+	 "phone":"7654356789",
+	 "coutses":["java","TestNG"]
+},
+{
+    "id": "3",
+	 "name": "Ram",
+	 "location":"Nepal",
+	 "phone":"8765466789",
+	 "coutses":["c#",".Net"]
+},
+}

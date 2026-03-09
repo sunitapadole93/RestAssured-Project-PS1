@@ -1,0 +1,152 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "John",
+      "location": "India",
+      "phone": "12345678909",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Kim",
+      "location": "US",
+      "phone": "12345678977",
+      "courses": [
+        "Python",
+        "Appium"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Seema",
+      "location": "Nepal",
+      "phone": "87654678977",
+      "courses": [
+        "Cypress",
+        "Karate"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Karim",
+      "location": "Bhutan",
+      "phone": "987655678977",
+      "courses": [
+        "C",
+        "C++"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Meena",
+      "location": "UK",
+      "phone": "45362655678977",
+      "courses": [
+        "C#",
+        "Python"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Karim",
+      "location": "Bhutan",
+      "phone": "987655678977",
+      "courses": [
+        "C",
+        "C++"
+      ]
+    },
+    {
+      "id": "ca1a",
+      "courses": [
+        "c",
+        "c++"
+      ],
+      "phone": "123456",
+      "name": "Scott",
+      "location": "india"
+    },
+    {
+      "id": "f8dd",
+      "courses": [
+        "c",
+        "c++"
+      ],
+      "phone": "123456",
+      "name": "Scott",
+      "location": "india"
+    },
+    {
+      "id": "6cb9",
+      "courses": [
+        "c",
+        "c++"
+      ],
+      "phone": "123456",
+      "name": "Scott",
+      "location": "india"
+    },
+    {
+      "id": "0aff",
+      "courses": [
+        "c",
+        "c++"
+      ],
+      "phone": "123456",
+      "name": "Neeta",
+      "location": "india"
+    },
+    {
+      "id": "1874",
+      "courses": [
+        "c",
+        "c++"
+      ],
+      "phone": "123456",
+      "name": "Meeta",
+      "location": "india"
+    },
+    {
+      "id": "bfa0",
+      "courses": [
+        "C",
+        "C++"
+      ],
+      "phone": "123456",
+      "name": "Scott",
+      "location": "France"
+    },
+    {
+      "id": "a71e",
+      "name": "Scott",
+      "location": "France",
+      "phone": "123456",
+      "courses": [
+        "C++"
+      ]
+    },
+    {
+      "id": "703e",
+      "name": "Scott",
+      "location": "France",
+      "phone": "123456",
+      "courses": [
+        "C++"
+      ]
+    },
+    {
+      "id": "b0f6",
+      "courses": [
+        "C++",
+        "java"
+      ],
+      "phone": "123456",
+      "name": "Scott",
+      "location": "France"
+    }
+  ]
+}
